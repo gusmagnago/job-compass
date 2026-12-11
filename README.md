@@ -38,11 +38,23 @@ an automatic rejection, and helps you apply well.
 
 ### Claude app (web, desktop, mobile)
 
+Copy this, paste it into a new Claude chat and send:
+
+```text
+Install the Job Compass skill for me. Read https://raw.githubusercontent.com/gusmagnago/job-compass/main/skills/job-compass/SKILL.md and save it as a skill exactly as written, without changing it. Then help me find a job.
+```
+
+Claude shows you the skill to review. Click **Save** and you're done.
+
+<details>
+<summary>Didn't work? Install it by hand (1 minute)</summary>
+
 1. In Claude, open **Settings → Capabilities** and turn on **Code execution and file creation**.
 2. [Download `job-compass.zip`](https://github.com/gusmagnago/job-compass/releases/latest/download/job-compass.zip). Don't unzip it.
 3. Go to **Customize → Skills → + → Create skill → Upload a skill** and choose the ZIP.
 
 Then start a new chat and say: **"Help me find a job"**.
+</details>
 
 ### Claude Code, Cursor, Codex and other agents
 
