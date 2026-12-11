@@ -1,0 +1,44 @@
+name: Check skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate SKILL.md frontmatter
+        run: |
+          pip install pyyaml --quiet
+          python3 - <<'EOF'
+          import pathlib, sys, yaml
+
+          path = pathlib.Path("skills/job-compass/SKILL.md")
+          parts = path.read_text(encoding="utf-8").split("---", 2)
+          if len(parts) < 3:
+              sys.exit("SKILL.md must start with a --- frontmatter block")
+
+          meta = yaml.safe_load(parts[1])
+          errors = []
+          if meta.get("name") != path.parent.name:
+              errors.append(f"name must match the folder: {path.parent.name}")
+          description = meta.get("description") or ""
+          if not description:
+              errors.append("description is required")
+          # claude.ai rejects skill uploads with descriptions over 200 characters
+          if len(description) > 200:
+              errors.append(f"description is {len(description)} characters; claude.ai allows 200")
+
+          if errors:
+              sys.exit("\n".join(errors))
+          print(f"OK: {meta['name']}, description {len(description)} characters")
+          EOF
+
+      - name: Check ZIP layout
+        run: |
+          cd skills && zip -qr ../job-compass.zip job-compass && cd ..
+          unzip -l job-compass.zip | grep -q " job-compass/SKILL.md$"
