@@ -15,6 +15,8 @@ Qualquer profissão. Qualquer país. No seu idioma.</p>
   <a href="README.md">English</a>
 </p>
 
+<p align="center"><sub>Também em: <a href="https://clawhub.ai/gusmagnago/skills/job-compass">ClawHub</a> · <a href="https://skills-hub.ai/skills/job-compass">Skills Hub</a></sub></p>
+
 ---
 
 Cansado de rolar sites de vagas e receber recusa minutos depois de se

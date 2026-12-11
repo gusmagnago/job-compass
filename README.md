@@ -15,6 +15,8 @@ Any profession. Any country. Your language.</p>
   <a href="README.pt-BR.md">Português</a>
 </p>
 
+<p align="center"><sub>Also on: <a href="https://clawhub.ai/gusmagnago/skills/job-compass">ClawHub</a> · <a href="https://skills-hub.ai/skills/job-compass">Skills Hub</a></sub></p>
+
 ---
 
 Tired of scrolling job boards and getting rejected minutes after applying?
