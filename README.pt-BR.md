@@ -38,6 +38,17 @@ combinam, avisa antes de uma recusa automática e te ajuda a se candidatar bem.
 
 ### App do Claude (web, desktop, celular)
 
+Copie o texto abaixo, cole numa conversa nova do Claude e envie:
+
+```text
+Instale a skill Job Compass para mim. Leia https://raw.githubusercontent.com/gusmagnago/job-compass/main/skills/job-compass/SKILL.md e salve como uma skill exatamente como está escrita, sem mudar nada. Depois me ajude a encontrar um emprego.
+```
+
+O Claude mostra a skill para você revisar. Clique em **Save** (Salvar) e pronto.
+
+<details>
+<summary>Não funcionou? Instale manualmente (1 minuto)</summary>
+
 1. No Claude, abra **Settings → Capabilities** e ative **Code execution and file creation**.
 2. [Baixe o `job-compass.zip`](https://github.com/gusmagnago/job-compass/releases/latest/download/job-compass.zip). Não descompacte.
 3. Vá em **Customize → Skills → + → Create skill → Upload a skill** e escolha o ZIP.
@@ -45,6 +56,7 @@ combinam, avisa antes de uma recusa automática e te ajuda a se candidatar bem.
 Os nomes estão em inglês, como aparecem no app. Se o seu Claude estiver em português, procure os equivalentes no mesmo lugar.
 
 Depois abra uma conversa nova e diga: **"Me ajuda a encontrar um emprego"**.
+</details>
 
 ### Claude Code, Cursor, Codex e outros agentes
 
