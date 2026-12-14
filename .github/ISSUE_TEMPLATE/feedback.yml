@@ -1,0 +1,43 @@
+name: Share feedback
+description: Tell us how Job Compass worked for you. Takes 2 minutes.
+title: "Feedback: "
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying Job Compass! Short answers are perfect. You can write in English or Portuguese.
+        Please don't include personal data such as your email, phone number or full CV.
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - Pasted the prompt into Claude
+        - Uploaded the ZIP in Claude
+        - npx skills add (Claude Code or another agent)
+        - Didn't manage to install it
+    validations:
+      required: true
+  - type: input
+    id: profession
+    attributes:
+      label: Your profession and target country
+      placeholder: "Nurse, moving to Ireland"
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked well?
+  - type: textarea
+    id: stuck
+    attributes:
+      label: Where did you get stuck, or what felt wrong?
+      description: For example a step that confused you, jobs that didn't fit, or advice that was wrong for your country.
+  - type: dropdown
+    id: recommend
+    attributes:
+      label: Would you send it to a friend who's job hunting?
+      options:
+        - "Yes"
+        - Maybe
+        - "No"

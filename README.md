@@ -77,6 +77,12 @@ Use the optional [Job Search Tracker](https://github.com/gusmagnago/job-search-t
 a Bauhaus-style board with drag and drop and a triage inbox.
 Job Compass exports `jobs.json` for it.
 
+## Tried it? Tell us
+
+Two minutes of feedback makes the next version better: what worked, where you got stuck, your profession and country.
+
+**[Share feedback →](https://github.com/gusmagnago/job-compass/issues/new?template=feedback.yml)**
+
 ## Principles
 
 - **You apply, always.** It never submits anything for you.

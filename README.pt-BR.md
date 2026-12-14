@@ -80,6 +80,12 @@ Use o [Job Search Tracker](https://github.com/gusmagnago/job-search-tracker),
 opcional: um quadro estilo Bauhaus com arrastar e soltar e uma caixa de
 triagem. O Job Compass exporta um `jobs.json` para ele.
 
+## Testou? Conta pra gente
+
+Dois minutos de feedback deixam a próxima versão melhor: o que funcionou, onde você travou, sua profissão e seu país. Pode responder em português.
+
+**[Dar feedback →](https://github.com/gusmagnago/job-compass/issues/new?template=feedback.yml)**
+
 ## Princípios
 
 - **Quem se candidata é sempre você.** Ela nunca envia nada por você.
